@@ -1,7 +1,17 @@
 # Amila Haputhanthri
 
-I’m a data scientist and BI engineer interested in using machine learning to understand climate impacts and help interpret model predictions.
+I’m a data scientist and BI engineer interested in how weather shapes crop yields. My research interests include explainable machine learning, time-series forecasting, and predicting the impacts of climate extremes.
 
-**MSc research at the Norwegian University of Life Sciences.** I used XGBoost and SHAP to study how temperature and precipitation relate to timothy grass yield in Norway and to explore cultivar performance under future climate scenarios. [Read the preprint](https://doi.org/10.2139/ssrn.6945436)
+## Climate and crop yield research
 
-**Research interests.** Explainable AI, climate-impact modelling, and applying machine learning to weather and climate data.
+For my MSc in Data Science at the Norwegian University of Life Sciences (NMBU), I studied how timothy grass genotypes might respond to a changing climate. I combined historical temperature and precipitation records with field trials from five sites in Norway. I evaluated ARIMA and LSTM models for yield prediction and explored how projected changes in temperature and precipitation could affect yields from 2030 to 2100. My thesis received a grade of A.
+
+In a related preprint, my co-authors and I used interpretable ensemble models, including XGBoost and SHAP analysis, to investigate which climate variables explained yield differences across Norwegian breeding trials. Precipitation emerged as the strongest predictor. [Read the preprint](https://doi.org/10.2139/ssrn.6945436)
+
+## Applied analytics
+
+I work as a Data Analytics and Power BI Consultant at Cosmo Japan, where I integrate data with SQL and develop reporting and predictive analyses for vehicle sales. My MBA research at the University of Moratuwa focused on pharmaceutical sales forecasting.
+
+I use Python, pandas and NumPy to prepare time-series data, scikit-learn and TensorFlow/Keras to build models, and RMSE and MAE to evaluate predictions.
+
+[ORCID](https://orcid.org/0009-0001-4133-5064) · [LinkedIn](https://www.linkedin.com/in/amilaprasanna)
