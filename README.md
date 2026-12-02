@@ -8,9 +8,13 @@ For my MSc in Data Science at the Norwegian University of Life Sciences (NMBU), 
 
 In a related preprint, my co-authors and I used interpretable ensemble models, including XGBoost and SHAP analysis, to investigate which climate variables explained yield differences across Norwegian breeding trials. Precipitation emerged as the strongest predictor. [Read the preprint](https://doi.org/10.2139/ssrn.6945436)
 
+## MBA thesis on pharmaceutical sales forecasting
+
+For my MBA in Information Technology at the University of Moratuwa, I studied sales patterns and forecasting for a Sri Lankan pharmaceutical supplier. My thesis, *Descriptive and Predictive Analytics of Pharmaceutical Sales – A Study on a Sri Lankan Pharmaceutical Supplier*, used Python and Jupyter to analyse sales data and explore forecasting methods including linear regression, random forests, XGBoost, ARIMA, and convolutional neural networks.
+
 ## Applied analytics
 
-I work as a Data Analytics and Power BI Consultant at Cosmo Japan, where I integrate data with SQL and develop reporting and predictive analyses for vehicle sales. My MBA research at the University of Moratuwa focused on pharmaceutical sales forecasting.
+I work as a Data Analytics and Power BI Consultant at Cosmo Japan, where I integrate data with SQL and develop reporting and predictive analyses for vehicle sales.
 
 I use Python, pandas and NumPy to prepare time-series data, scikit-learn and TensorFlow/Keras to build models, and RMSE and MAE to evaluate predictions.
 
