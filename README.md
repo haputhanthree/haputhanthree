@@ -6,7 +6,7 @@ I’m a data scientist and BI engineer interested in how weather shapes crop yie
 
 For my MSc in Data Science at the Norwegian University of Life Sciences (NMBU), I studied how timothy grass genotypes might respond to a changing climate. I combined historical temperature and precipitation records with field trials from five sites in Norway. I evaluated ARIMA and LSTM models for yield prediction and explored how projected changes in temperature and precipitation could affect yields from 2030 to 2100. My thesis received a grade of A.
 
-In a related preprint, my co-authors and I used interpretable ensemble models, including XGBoost and SHAP analysis, to investigate which climate variables explained yield differences across Norwegian breeding trials. Precipitation emerged as the strongest predictor. [Read the preprint](https://doi.org/10.2139/ssrn.6945436)
+In a related preprint, my co-authors and I used interpretable ensemble models, including XGBoost and SHAP analysis, to investigate which climate variables explained yield differences across Norwegian breeding trials. Precipitation emerged as the strongest predictor. [Read the preprint](https://doi.org/10.2139/ssrn.6945436) · [Explore the forecasting notebooks](https://github.com/haputhanthree/timothy-yield-forecasting#readme)
 
 ## MBA Research — Pharmaceutical Sales Forecasting in Sri Lanka
 
